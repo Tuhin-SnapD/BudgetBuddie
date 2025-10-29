@@ -329,7 +329,6 @@ We welcome contributions!💖 Here's how you can help:
 
 ### Contributors
 
-- **[Tuhin-SnapD](https://github.com/Tuhin-SnapD)** - Project Owner
 - **[Ayushi-Rahane](https://github.com/Ayushi-Rahane)** - Contributor
 
 ### How to Contribute

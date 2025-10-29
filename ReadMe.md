@@ -53,7 +53,7 @@ A comprehensive Flask-based personal budget management application that helps yo
 
 ## 🖼️ Screenshots
 
-> _Screenshots will be added soon. Stay tuned!_
+![BudgetBuddie Landing Page](landing.png)
 
 ## 📁 Project Structure
 
